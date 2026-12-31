@@ -1,4 +1,4 @@
-DataPilot
+## DataPilot
 
 Painel interativo de vendas construído com Streamlit e Plotly, integrado a um assistente de perguntas sobre os dados via OpenRouter (ask_openrouter).
 
